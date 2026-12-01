@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Koskino</title>
+<style>
+  :root { --ink:#1d1b1a; --accent:#c4502f; --paper:#faf8f6; --muted:#5f5a56; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.6; }
+  .wrap { max-width:720px; margin:0 auto; padding:32px 22px 80px; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:34px 0 8px; color:var(--accent); }
+  .updated { color:var(--muted); font-size:.9rem; margin-bottom:24px; }
+  a { color:var(--accent); }
+  ul { padding-left:1.2em; } li { margin:4px 0; }
+  .box { background:#fff; border:1px solid #e8e2dc; border-radius:12px; padding:14px 16px; margin:16px 0; }
+  footer { margin-top:48px; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Datenschutzerklärung</h1>
+  <div class="updated">Koskino · Stand: Dezember 2026</div>
+
+  <div class="box">
+  <strong>Kurzfassung:</strong> Koskino hat kein Benutzerkonto und keinen eigenen Server.
+  Deine Postfach-Zugänge liegen nur im Schlüsselbund deines iPhones – nicht in iCloud, nicht im
+  Backup, nicht bei uns. Die App verbindet sich direkt mit Gmail bzw. Yahoo und schickt neue Mails
+  zur Einordnung direkt an Anthropic (Claude) – mit <strong>deinem eigenen</strong> API-Schlüssel.
+  Wir sehen weder deine Mails noch deine Zugangsdaten. Keine Werbung, kein Tracking.
+  </div>
+
+  <h2>1. Verantwortlicher</h2>
+  <p>
+    Cornelius Maria Konieczny<br>
+    Schulstraße 38, 46244 Bottrop, Deutschland<br>
+    E-Mail: <a href="mailto:koniecznycornelius@gmail.com">koniecznycornelius@gmail.com</a>
+  </p>
+
+  <h2>2. Postfach-Zugang (Gmail, Yahoo)</h2>
+  <p>Du verbindest dein Postfach mit deiner Adresse und einem App-Passwort deines Mail-Anbieters.
+  Koskino speichert das App-Passwort ausschließlich im Schlüsselbund dieses Geräts (nicht
+  synchronisiert, nicht im Backup) und verbindet sich damit verschlüsselt (TLS) direkt mit den
+  Servern von Google bzw. Yahoo. Koskino liest neue Mails im Posteingang, die Empfängeradressen
+  deines Gesendet-Ordners (um echte Kontakte zu erkennen) und setzt auf Wunsch einen Stern an
+  wichtigen Mails. Es werden keine Mails gelöscht, verschickt oder verschoben. Ein App-Passwort
+  kannst du jederzeit bei deinem Anbieter widerrufen.</p>
+
+  <h2>3. Einordnung durch Claude (Anthropic)</h2>
+  <p>Um zu entscheiden, welche Mails wichtig sind, sendet Koskino direkt von deinem Gerät an die
+  <strong>Anthropic PBC</strong> (USA):</p>
+  <ul>
+    <li>Absendername und -adresse, Betreff, Datum und den Anfang des Mailtextes neuer Mails,</li>
+    <li>ob der Absender ein bekannter Kontakt ist (ja/nein),</li>
+    <li>deine Regeln dazu, was dir wichtig ist, und Beispiele, die du selbst umsortiert hast.</li>
+  </ul>
+  <p>Das geschieht nur mit deinem eigenen Anthropic-API-Schlüssel und im Rahmen deines Vertrags mit
+  Anthropic (<a href="https://www.anthropic.com/legal/privacy">Datenschutzhinweise von Anthropic</a>).
+  Rechtsgrundlage ist deine Einwilligung durch die Einrichtung (Art. 6 Abs. 1 lit. a DSGVO). Bitte
+  beachte, dass Mails auch Daten Dritter (der Absender) enthalten.</p>
+
+  <h2>4. Daten auf deinem Gerät</h2>
+  <p>Geladene Mails (bis 45 Tage), Einordnungen, Regeln und erkannte Kontaktadressen liegen
+  verschlüsselt im App-Speicher (iOS-Datenschutzklasse „bis zur ersten Entsperrung“) und sind vom
+  Backup ausgeschlossen. Die App lässt sich mit Face ID oder Code sperren. Unter „Einstellungen →
+  Alle Daten von diesem iPhone löschen“ entfernst du Zugänge, Schlüssel und Mails vollständig.</p>
+
+  <h2>5. Mitteilungen</h2>
+  <p>Mitteilungen zu wichtigen Mails erzeugt die App lokal auf deinem Gerät; es gibt keinen
+  Push-Server.</p>
+
+  <h2>6. Keine Werbung, kein Tracking</h2>
+  <p>Koskino enthält keine Werbung und keine Analyse- oder Absturz-Dienste von Drittanbietern.
+  Bilder aus dem Netz in Mails werden standardmäßig nicht geladen.</p>
+
+  <h2>7. Deine Rechte</h2>
+  <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung,
+  Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie das Recht, dich bei einer
+  Datenschutz-Aufsichtsbehörde zu beschweren. Da wir keine Daten von dir speichern, übst du die
+  meisten Rechte direkt in der App aus. Bei Fragen erreichst du uns unter der oben genannten Adresse.</p>
+
+  <h2>8. Änderungen</h2>
+  <p>Ändert sich Koskino so, dass andere Daten verarbeitet werden, passen wir diese Erklärung an.</p>
+
+  <footer>Koskino · <a href="../">Support</a></footer>
+</div>
+</body>
+</html>
